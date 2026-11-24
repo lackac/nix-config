@@ -48,6 +48,7 @@
       programs.zsh = {
         enable = true;
         enableCompletion = true;
+        defaultKeymap = "emacs";
         autocd = true;
         dirHashes = {
           Code = "$HOME/Code";
