@@ -5,11 +5,11 @@
     let
       leaf = pkgs.stdenvNoCC.mkDerivation (finalAttrs: {
         pname = "leaf";
-        version = "0.18.0";
+        version = "0.19.1";
 
         src = pkgs.fetchurl {
           url = "https://github.com/DeepanshuMishraa/leaf/releases/download/v${finalAttrs.version}/leaf-aarch64-apple-darwin.tar.gz";
-          hash = "sha256-+Os8F87QWps3abnva1rIXd+zisY1DB7nJ/r0V0B+Qxo=";
+          hash = "sha256-qlomRGSdVudqCGBoVkCv8+TYpIZOV4kauNgXzScAk98=";
         };
 
         sourceRoot = ".";
