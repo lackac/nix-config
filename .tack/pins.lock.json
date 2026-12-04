@@ -1,0 +1,200 @@
+{
+  "$declared": {
+    "cli-toolbox": "github:lackac/cli-toolbox",
+    "colmena": "github:zhaofengli/colmena",
+    "determinate": "https://flakehub.com/f/DeterminateSystems/determinate/*",
+    "disko": "github:nix-community/disko",
+    "flake-parts": "github:hercules-ci/flake-parts",
+    "home-manager": "github:nix-community/home-manager",
+    "homebrew-anomalyco": "github:anomalyco/homebrew-tap",
+    "homebrew-cask": "github:homebrew/homebrew-cask",
+    "homebrew-core": "github:homebrew/homebrew-core",
+    "import-tree": "github:vic/import-tree",
+    "kickstart": "github:lackac/kickstart",
+    "llm-agents": "github:numtide/llm-agents.nix",
+    "nix-darwin": "github:nix-darwin/nix-darwin",
+    "nix-homebrew": "github:zhaofengli-wip/nix-homebrew",
+    "nixos-hardware": "github:NixOS/nixos-hardware",
+    "nixos-raspberrypi": "github:nvmd/nixos-raspberrypi/main",
+    "nixpkgs": "github:nixos/nixpkgs/nixos-unstable",
+    "nvf-config": "github:lackac/nvf-config",
+    "rex": "https://pkgs.superlogical.com/rex/nix/preview.tar.gz",
+    "sops-nix": "github:mic92/sops-nix",
+    "srvos": "github:nix-community/srvos",
+    "treefmt-nix": "github:numtide/treefmt-nix"
+  },
+  "cli-toolbox": {
+    "type": "github",
+    "owner": "lackac",
+    "repo": "cli-toolbox",
+    "rev": "4fe6cb78c4e1281cd74a78d4256112fcfa05e296",
+    "narHash": "sha256-hsws7mWW+XYVgwgsm/VvXaWsbVXFETtQIsA6SJS9AeA=",
+    "lastModified": 1791404999
+  },
+  "colmena": {
+    "type": "github",
+    "owner": "zhaofengli",
+    "repo": "colmena",
+    "rev": "858a26f2f3b2c410ea94563640e93113ef8f5629",
+    "narHash": "sha256-glr7cCUWG3tk8q52Y62ihe4WYslkZloTxux0b3RC3TI=",
+    "lastModified": 1796324930
+  },
+  "determinate": {
+    "type": "tarball",
+    "url": "https://api.flakehub.com/f/pinned/DeterminateSystems/determinate/3.24.4/01a23c05-dd52-7a02-8081-97ac861da5a7/source.tar.gz",
+    "rev": "aeef61335cc78ee07f1daf14df6d7bb974707ee3",
+    "narHash": "sha256-lUfjGFpzjALy6Ac2XvkVfYKkXJnUoh+z108wxTtr3BA=",
+    "lastModified": 1796303143,
+    "revCount": 459
+  },
+  "disko": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "disko",
+    "rev": "b4b178f363e2e301a6137d734414b1c0182690aa",
+    "narHash": "sha256-D95UsazXHYGv3cCKoiKAdkWttY+IewbtrCy1IB/b7rQ=",
+    "lastModified": 1796026689
+  },
+  "flake-parts": {
+    "type": "github",
+    "owner": "hercules-ci",
+    "repo": "flake-parts",
+    "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
+    "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
+    "lastModified": 1796169493
+  },
+  "home-manager": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "home-manager",
+    "rev": "782454e2b534532bf0dfbd23227cd9c98a7a7f28",
+    "narHash": "sha256-iWVYnOfaPAyAwOsmObU2mZxdvAm70yruQ+hnThl5syw=",
+    "lastModified": 1796309565
+  },
+  "homebrew-anomalyco": {
+    "type": "github",
+    "owner": "anomalyco",
+    "repo": "homebrew-tap",
+    "rev": "775d22e11533af8a5a0a88a21dd70075432928e8",
+    "narHash": "sha256-YlYZIicvpido2VWd2dXt8rMq69eSgeta+uyM8GzpKNk=",
+    "lastModified": 1796362771
+  },
+  "homebrew-cask": {
+    "type": "github",
+    "owner": "homebrew",
+    "repo": "homebrew-cask",
+    "rev": "c9401f868f5cdd0c60ae49f0bcf11c775466be1d",
+    "narHash": "sha256-gu1GusZ6GcTWrQ46AiAe0OIA0AhRsehzrTWm49V+Hok=",
+    "lastModified": 1796372433
+  },
+  "homebrew-core": {
+    "type": "github",
+    "owner": "homebrew",
+    "repo": "homebrew-core",
+    "rev": "9dd39e30062f1c0d589c28def5ebdd9c26b5bea5",
+    "narHash": "sha256-7X060yXUlwnYdkFwseowRJQuvXIcff4mFN9+xEgbn1c=",
+    "lastModified": 1796373254
+  },
+  "import-tree": {
+    "type": "github",
+    "owner": "vic",
+    "repo": "import-tree",
+    "rev": "eb1b52eaecc57f7c136d07ae8a93e724dfecac46",
+    "narHash": "sha256-ljEMTXP/rH0tOvDzc9gzwww6KcHRPRnEHzd9lK48V7s=",
+    "lastModified": 1788467110
+  },
+  "kickstart": {
+    "type": "github",
+    "owner": "lackac",
+    "repo": "kickstart",
+    "rev": "e66cab54c289f12d20d14385085b3b2fffd6ef02",
+    "narHash": "sha256-1GnywFsrTohZhlzHLaEsO/3jcTyg6LOYixP8wy+glfI=",
+    "lastModified": 1791217206
+  },
+  "llm-agents": {
+    "type": "github",
+    "owner": "numtide",
+    "repo": "llm-agents.nix",
+    "rev": "6a857f7c6d24407ac519eb96cbce9e198db4894b",
+    "narHash": "sha256-1EucZyuO+EhI1OxoDvDJxL9dv7p+XvJdpcUV91kf5D8=",
+    "lastModified": 1796329380
+  },
+  "nix-darwin": {
+    "type": "github",
+    "owner": "nix-darwin",
+    "repo": "nix-darwin",
+    "rev": "577bc862f3874459327c8b4cdf40c276c7e3f496",
+    "narHash": "sha256-WCJhx2FSyKfD6WUafVV0uQdMSzxHh6deihCY1P5zvRg=",
+    "lastModified": 1796352728
+  },
+  "nix-homebrew": {
+    "type": "github",
+    "owner": "zhaofengli-wip",
+    "repo": "nix-homebrew",
+    "rev": "b279e781fbfede43b2b20e7278cf3c5312ca3301",
+    "narHash": "sha256-qpfNQ5tFivEE9t7CsQcir3FTCr6zYji53YS9pm3AzyA=",
+    "lastModified": 1795755327
+  },
+  "nixos-hardware": {
+    "type": "github",
+    "owner": "NixOS",
+    "repo": "nixos-hardware",
+    "rev": "274a526859231d19c0de183ffb3b97857461b6c8",
+    "narHash": "sha256-StunNPOxevK93m78TUXd9/29ICxojoQiyM+wOK4g+wo=",
+    "lastModified": 1796139414
+  },
+  "nixos-raspberrypi": {
+    "type": "github",
+    "owner": "nvmd",
+    "repo": "nixos-raspberrypi",
+    "rev": "7920be4944456464b22fb8ce6c387a346b3047e5",
+    "narHash": "sha256-NgCYUbNgGcrTyIzNpaCVSiRR3TmCDCfx4QX02NebE9A=",
+    "lastModified": 1795132576
+  },
+  "nixpkgs": {
+    "type": "github",
+    "owner": "nixos",
+    "repo": "nixpkgs",
+    "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+    "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+    "lastModified": 1796087880
+  },
+  "nvf-config": {
+    "type": "github",
+    "owner": "lackac",
+    "repo": "nvf-config",
+    "rev": "95150085606a87eb52c9e622feefe746b1aeee7e",
+    "narHash": "sha256-yJinIW9WOenwAJv8iu43iNe5K46HDfOaJ/jejXlsd54=",
+    "lastModified": 1796376699
+  },
+  "rex": {
+    "type": "tarball",
+    "url": "https://pkgs.superlogical.com/rex/nix/preview/1.0.1-preview.1.tar.gz",
+    "narHash": "sha256-7YDNiDH3vH76s7b2/gEc3xxwE/7PCCLRVKQFEbDlEYQ=",
+    "lastModified": 1796314905
+  },
+  "sops-nix": {
+    "type": "github",
+    "owner": "mic92",
+    "repo": "sops-nix",
+    "rev": "d797e27c9d03344ffafabb8552549441517b04df",
+    "narHash": "sha256-iTiR9jR4eQz71CPCpaVSbSRzKqRfwcEDDriQ+GNHLio=",
+    "lastModified": 1796303628
+  },
+  "srvos": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "srvos",
+    "rev": "4e0da055c73acb4875ab6eef1589d5b16c0a2922",
+    "narHash": "sha256-VWC4cx6aV2pbO+t7Qg/mbIpwas2OzC1e6CWjjeoxH+w=",
+    "lastModified": 1796264913
+  },
+  "treefmt-nix": {
+    "type": "github",
+    "owner": "numtide",
+    "repo": "treefmt-nix",
+    "rev": "6a8b297e5511e51b6da5b6c72de8ff85aba1dcaf",
+    "narHash": "sha256-E2C564piKu5af5zZVZh2xQjz/eH45Dj8o8xRGfzT5L0=",
+    "lastModified": 1796276933
+  }
+}

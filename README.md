@@ -12,6 +12,15 @@ Personal dendritic Nix flake for macOS and NixOS hosts.
 
 See `Justfile` for the full command surface.
 
+## Updating pins
+
+The dev shell provides `tack`. Run `tack look` to preview updates,
+`just upp <pin>` to update one pin, or `just up` to update all pins.
+Commit `.tack/pins.lock.json` with changes to `.tack/pins.toml`.
+
+This repo and `nvf-config` both track `nixos-unstable`. Update nixpkgs in
+both checkouts around the same time if you want to reuse local Neovim builds.
+
 ## Project Templates
 
 Use `kickstart` to create a Nix, Elixir, or Phoenix project with a pinned Nix shell
@@ -24,7 +33,7 @@ kickstart phoenix my_app --agentic -- --no-ecto
 ```
 
 Kickstart is maintained in its own [repository](https://git.lackac.hu/lackac/kickstart).
-Its flake input follows this configuration's nixpkgs.
+Its Tack pin follows this configuration's nixpkgs.
 
 ## Local Narration
 

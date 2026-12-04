@@ -1,0 +1,78 @@
+[all_follow]
+nixpkgs = "nixpkgs"
+treefmt-nix = "treefmt-nix"
+
+[groups.homebrew-taps]
+type = "fetch"
+
+[inputs.cli-toolbox]
+url = "github:lackac/cli-toolbox"
+
+[inputs.determinate]
+url = "https://flakehub.com/f/DeterminateSystems/determinate/*"
+# Determinate tracks its own Nixpkgs releases.
+exclude_follow = ["nixpkgs"]
+
+[inputs.flake-parts]
+url = "github:hercules-ci/flake-parts"
+follows = { nixpkgs-lib = "nixpkgs" }
+
+[inputs.home-manager]
+url = "github:nix-community/home-manager"
+
+[inputs.homebrew-taps.homebrew-anomalyco]
+url = "github:anomalyco/homebrew-tap"
+
+[inputs.homebrew-taps.homebrew-cask]
+url = "github:homebrew/homebrew-cask"
+
+[inputs.homebrew-taps.homebrew-core]
+url = "github:homebrew/homebrew-core"
+
+[inputs.homelab.colmena]
+url = "github:zhaofengli/colmena"
+
+[inputs.homelab.disko]
+url = "github:nix-community/disko"
+
+[inputs.homelab.nixos-hardware]
+url = "github:NixOS/nixos-hardware"
+
+[inputs.homelab.srvos]
+url = "github:nix-community/srvos"
+
+[inputs.import-tree]
+url = "github:vic/import-tree"
+
+[inputs.kickstart]
+url = "github:lackac/kickstart"
+
+[inputs.llm-agents]
+url = "github:numtide/llm-agents.nix"
+
+[inputs.nix-darwin]
+url = "github:nix-darwin/nix-darwin"
+
+[inputs.nix-homebrew]
+url = "github:zhaofengli-wip/nix-homebrew"
+
+[inputs.nixos-raspberrypi]
+url = "github:nvmd/nixos-raspberrypi/main"
+# Oxygen tracks the upstream stable NixOS release on its own cadence.
+exclude_follow = ["nixpkgs"]
+frozen = true
+
+[inputs.nixpkgs]
+url = "github:nixos/nixpkgs/nixos-unstable"
+
+[inputs.nvf-config]
+url = "github:lackac/nvf-config"
+
+[inputs.rex]
+url = "https://pkgs.superlogical.com/rex/nix/preview.tar.gz"
+
+[inputs.sops-nix]
+url = "github:mic92/sops-nix"
+
+[inputs.treefmt-nix]
+url = "github:numtide/treefmt-nix"

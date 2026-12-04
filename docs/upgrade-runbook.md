@@ -32,6 +32,8 @@ It focuses on routine input updates and staged rollouts across existing hosts. I
 Prefer smaller upgrade units over a full lockfile refresh.
 
 - Single-input update: `just upp <input>`
+- Homebrew tap update: `tack look -v homebrew-taps`, then `just upp homebrew-taps`
+- Home lab update: `tack look -v homelab`, then `just upp homelab`
 - Full lockfile refresh: `just up`
 
 Useful examples:
@@ -42,12 +44,18 @@ Useful examples:
 - `just upp colmena`
 
 Use a full refresh only when you intentionally want a broader reconciliation pass.
+Run `just upp nixpkgs` in both this repo and `nvf-config` around the same time.
+Each standalone flake tracks `nixos-unstable` independently.
+
+The `homelab` group covers Colmena, Disko, `nixos-hardware`, and SrvOS.
+Oxygen's `nixos-raspberrypi` pin stays separate and frozen in bulk updates.
+Run `just upp nixos-raspberrypi` when you intend to update Oxygen's platform.
 
 ## 4) Pre-upgrade checks
 
 Before touching a host:
 
-1. Review the lockfile diff and note which inputs changed.
+1. Review `.tack/pins.lock.json` and note which pins changed.
 2. Run the shared flake validation:
 
    ```sh
@@ -125,7 +133,7 @@ Notes:
 
 - `docs/bootstrap-darwin.md` covers bootstrap and interactive setup details; do not duplicate them here.
 - Homebrew activation can perform live updates, so expect Darwin upgrades to be less deterministic than pure Nix evaluation.
-- Determinate Nix upgrades are not driven by `nix flake update`; run `just darwin-upgrade <host>` when `determinate-nixd status` reports a newer version.
+- Updating the Determinate pin does not upgrade the running Nix daemon. Run `just darwin-upgrade <host>` when `determinate-nixd status` reports a newer version.
 
 ## 7) NixOS track
 

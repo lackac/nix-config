@@ -8,10 +8,10 @@ check:
   nix flake check
 
 up:
-  nix flake update
+  tack update
 
 upp input:
-  nix flake update {{input}}
+  tack update {{quote(input)}}
 
 deploy host:
   colmena apply --on {{host}} --build-on-target

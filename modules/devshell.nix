@@ -14,6 +14,7 @@
             # Nix tools
             nil
             nixfmt
+            tack
 
             # Secrets
             age
