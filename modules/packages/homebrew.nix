@@ -41,7 +41,7 @@
           "google-chrome"
           "google-drive"
           "hammerspoon"
-          "jordanbaird-ice"
+          "hiddenbar"
           "obsidian"
           "session-manager-plugin"
           "shortcat"
