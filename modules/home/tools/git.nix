@@ -83,7 +83,8 @@
           };
 
           url."git@git.lackac.hu:lackac/".insteadOf = "lackac:";
-          url."ssh://git@github.com/".insteadOf = "https://github.com/";
+          # Keep HTTPS clones and fetches on HTTPS; use SSH for pushes.
+          url."ssh://git@github.com/".pushInsteadOf = "https://github.com/";
 
           gpg.format = "ssh";
           commit.gpgsign = true;
