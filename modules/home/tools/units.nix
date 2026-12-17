@@ -64,11 +64,8 @@ in
           unitsStateDir = "${config.xdg.stateHome}/units";
         in
         {
-          sops = {
-            defaultSopsFile = lithiumSecretsFile;
-            secrets = lib.mkIf lithiumHasUnitsSecret {
-              "units/openexchangerates-app-id".path = "${config.xdg.configHome}/units/openexchangerates-app-id";
-            };
+          sops.secrets = lib.mkIf lithiumHasUnitsSecret {
+            "units/openexchangerates-app-id".path = "${config.xdg.configHome}/units/openexchangerates-app-id";
           };
 
           launchd.agents.units-currency-refresh = {

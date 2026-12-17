@@ -1,5 +1,39 @@
 { ... }:
 {
+  flake.modules.homeManager.github-read =
+    {
+      config,
+      lib,
+      pkgs,
+      ...
+    }:
+    let
+      secretsText = builtins.readFile config.sops.defaultSopsFile;
+      hasGithubSecret = lib.hasInfix "\ngithub:" "\n${secretsText}";
+      token = config.sops.secrets."github/token";
+      helper = pkgs.writeShellScript "git-credential-github-read" ''
+        [ "$1" = get ] || exit 0
+        password=$(<${lib.escapeShellArg token.path}) || exit 1
+        [ -n "$password" ] || exit 1
+        printf 'username=x-access-token\npassword=%s\n' "$password"
+      '';
+    in
+    lib.mkIf hasGithubSecret {
+      sops.secrets."github/token" = { };
+      sops.templates."github.conf".content = ''
+        access-tokens = github.com=${config.sops.placeholder."github/token"}
+      '';
+      xdg.configFile."nix/nix.conf".text = ''
+        !include ${config.sops.templates."github.conf".path}
+      '';
+      home.sessionVariables.TACK_NIX_CONF_TOKENS = "1";
+
+      programs.git.settings.credential."https://github.com".helper = [
+        "" # Reset inherited helpers, including macOS Keychain.
+        "${helper}"
+      ];
+    };
+
   flake.modules.homeManager.git =
     { vars, pkgs, ... }:
     {

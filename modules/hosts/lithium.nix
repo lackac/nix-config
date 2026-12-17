@@ -35,6 +35,11 @@ let
     networking.computerName = "lithium";
     system.stateVersion = 6;
 
+    home-manager.users.${config.vars.username} = {
+      imports = [ config.flake.modules.homeManager.github-read ];
+      sops.defaultSopsFile = ../../secrets/lithium.yaml;
+    };
+
     homebrew = {
       brews = [ "nextdns" ];
 

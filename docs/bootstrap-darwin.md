@@ -66,7 +66,7 @@ ______________________________________________________________________
 
 Only needed if this host consumes sops secrets during activation.
 
-For `lithium` today, this step can be skipped on first switch.
+Lithium needs the admin age key to decrypt `secrets/lithium.yaml`.
 
 If needed, place the key at:
 
@@ -87,6 +87,28 @@ Trusted channels for obtaining the key:
 If you ever need to generate/rotate a key, do it on an already trusted existing
 device first, store it in your secret manager, then bootstrap new machines from
 that stored key.
+
+### Read-only GitHub access
+
+To enable private HTTPS fetches on lithium, create a [fine-grained token](https://github.com/settings/personal-access-tokens/new)
+for `lackac` with **Contents: Read-only** on the required repositories.
+Leave all other permissions at their defaults (Metadata is read-only).
+
+Run `sops edit secrets/lithium.yaml` and add this top-level entry alongside the existing secrets:
+
+```yaml
+github:
+  token: <fine-grained token>
+```
+
+Before switching, move any unmanaged `~/.config/nix/nix.conf` aside. Home Manager
+will manage that file and include the private configuration rendered by sops-nix.
+Retire any previous `access-tokens.conf` credential after verifying the switch.
+
+Start a new login shell and check `tack look -v <private-pin>` and
+`GIT_TERMINAL_PROMPT=0 git ls-remote https://github.com/lackac/<private-repo>.git HEAD`.
+Jobs outside the login shell must set `TACK_NIX_CONF_TOKENS=1` for Tack.
+Git reads the token on demand for GitHub HTTPS; pushes use SSH.
 
 ______________________________________________________________________
 
