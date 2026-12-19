@@ -20,7 +20,6 @@ let
     keyboard-layout
     onePassword
     onePasswordSshAgent
-    opencode-desktop
     rex
     ollama
     ollama-tailnet-proxy
