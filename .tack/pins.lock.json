@@ -11,6 +11,7 @@
     "homebrew-core": "github:homebrew/homebrew-core",
     "import-tree": "github:vic/import-tree",
     "kickstart": "github:lackac/kickstart",
+    "leaf": "github:DeepanshuMishraa/leaf/main",
     "llm-agents": "github:numtide/llm-agents.nix",
     "nix-darwin": "github:nix-darwin/nix-darwin",
     "nix-homebrew": "github:zhaofengli-wip/nix-homebrew",
@@ -126,6 +127,15 @@
     "rev": "e66cab54c289f12d20d14385085b3b2fffd6ef02",
     "narHash": "sha256-1GnywFsrTohZhlzHLaEsO/3jcTyg6LOYixP8wy+glfI=",
     "lastModified": 1791217206
+  },
+  "leaf": {
+    "type": "github",
+    "owner": "DeepanshuMishraa",
+    "repo": "leaf",
+    "rev": "8d54a462455363343fb8891cd7eadc3e32a291c0",
+    "narHash": "sha256-0Bx5kG+qSCpUyiuX9ab2L6MZ3JYzNbrIkWz491t0E7o=",
+    "lastModified": 1797682198,
+    "public": true
   },
   "llm-agents": {
     "type": "github",

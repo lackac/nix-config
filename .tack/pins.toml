@@ -47,6 +47,9 @@ url = "github:vic/import-tree"
 [inputs.kickstart]
 url = "github:lackac/kickstart"
 
+[inputs.leaf]
+url = "github:DeepanshuMishraa/leaf/main"
+
 [inputs.llm-agents]
 url = "github:numtide/llm-agents.nix"
 
