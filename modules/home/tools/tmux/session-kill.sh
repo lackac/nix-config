@@ -126,7 +126,7 @@ is_safe_command() {
 
 is_risky_command() {
   case "$1" in
-  git | nvim | oh-my-openagent | opencode | rsync | scp | ssh | vim)
+  git | nvim | opencode | rsync | scp | ssh | vim)
     return 0
     ;;
   esac

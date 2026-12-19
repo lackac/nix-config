@@ -84,10 +84,6 @@
           "tags"
           ".tags"
           ".tags[0-9]"
-          "devlog.md"
-          ".private-journal"
-          ".omo/"
-          ".sisyphus/"
           ".stignore"
           ".stfolder"
           ".jj/"
@@ -117,6 +113,7 @@
           };
 
           url."git@git.lackac.hu:lackac/".insteadOf = "lackac:";
+          url."git@forge.100starlings.com:100s/".insteadOf = "100s:";
           # Keep HTTPS clones and fetches on HTTPS; use SSH for pushes.
           url."ssh://git@github.com/".pushInsteadOf = "https://github.com/";
 
