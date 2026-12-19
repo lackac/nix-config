@@ -16,8 +16,7 @@ brainstorming and execution. Long-lived operational guidance belongs in
   git before flake evaluation can see them. Untracked files are not part of the
   git-backed flake source snapshot.
 - **Hosts:** carbon (NixOS/x86_64, N100 server), boron (NixOS/x86_64, N100
-  server), beryllium (darwin/aarch64, Mac Mini), lithium (darwin/aarch64,
-  MacBook)
+  server), lithium (darwin/aarch64, MacBook)
 - **Home-manager:** Primary user-level shell and tool configuration via
   `programs.*` and `home.packages`.
 - **Secrets:** sops-nix with age encryption. Keys in `.sops.yaml`, secrets in
@@ -168,14 +167,13 @@ local plan files.
 - Use Forgejo issues as the source of truth for follow-up work, migration gaps,
   and deferred decisions.
 - Use milestones to group work by migration phase:
-  - `Beryllium smoke test`
   - `Lithium rebuild`
   - `Post-migration cleanup`
 - Use labels consistently:
   - `area/*` for subsystem (`area/darwin`, `area/bootstrap`, `area/apps`,
     `area/networking`, `area/docs`)
   - `type/*` for work kind (`type/feature`, `type/task`, `type/research`)
-  - `host/*` for host-specific work (`host/beryllium`, `host/lithium`)
+  - `host/*` for host-specific work (`host/lithium`)
 - When new work is discovered during implementation or migration, create or
   update an issue instead of relying on ad-hoc local notes.
 - Keep public repo docs concise; put fast-changing operational notes either in

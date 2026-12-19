@@ -52,5 +52,5 @@ for voice selection and dependency updates.
 
 ## Hosts
 
-- `lithium`: primary darwin host.
+- `lithium`: Darwin host.
 - `carbon`, `boron`, `oxygen`: NixOS hosts.

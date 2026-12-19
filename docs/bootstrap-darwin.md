@@ -156,18 +156,13 @@ ______________________________________________________________________
 
 ## 8. Syncthing
 
-Syncthing is enabled declaratively on Darwin hosts, including `beryllium`.
+Nix enables Syncthing on `lithium`.
 
-Target shape:
+Declarative settings:
 
 - stable device IDs live in `vars.syncthing.deviceIds`
-- shared Syncthing policy is managed in nix
-- `~/Code` and `~/Life` are the first shared folders modeled in nix between
-  `lithium` and `beryllium`
-- `~/Code/.stignore` is managed declaratively, so ignore policy survives a new
-  machine bootstrap
-- devices and folders not modeled in nix remain outside this shape until they
-  are intentionally brought in
+- Nix configures `~/Code`, `~/Life`, and `~/Code/.stignore`
+- Syncthing preserves devices and folders managed through its UI
 
 Connectivity policy:
 

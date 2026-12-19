@@ -14,9 +14,8 @@ It focuses on routine input updates and staged rollouts across existing hosts. I
 
 ## 2) Host groups
 
-### Darwin hosts
+### Darwin host
 
-- `beryllium`
 - `lithium`
 
 ### NixOS hosts
@@ -75,16 +74,14 @@ If `just check` fails, stop and fix the evaluation issue before any host-level r
 Use this order by default:
 
 1. Shared evaluation
-2. `beryllium`
-3. `lithium`
-4. `carbon`
-5. `boron`
-6. `oxygen` later, as a separate maintenance task
+2. `lithium`
+3. `carbon`
+4. `boron`
+5. `oxygen` later, as a separate maintenance task
 
 Rationale:
 
 - Darwin has weaker rollback than NixOS, so upgrade it early but in small, local steps.
-- `beryllium` is the lighter Darwin canary.
 - `carbon` and `boron` carry more service state and should only move after earlier phases pass.
 - `oxygen` follows its own cadence and should not block normal fleet updates.
 
@@ -92,19 +89,15 @@ Proceed to the next host only after the current host passes its validation check
 
 ## 6) Darwin track
 
-Run Darwin upgrades one host at a time.
-
 ### Check
 
 ```sh
-just darwin-check beryllium
 just darwin-check lithium
 ```
 
 ### Apply
 
 ```sh
-just darwin-switch beryllium
 just darwin-switch lithium
 ```
 
@@ -113,7 +106,6 @@ maintenance recipe instead. This upgrades the active Nix installation before
 applying the Darwin configuration:
 
 ```sh
-just darwin-upgrade beryllium
 just darwin-upgrade lithium
 ```
 

@@ -27,7 +27,6 @@
           type = lib.types.attrsOf (lib.types.nullOr lib.types.str);
           default = {
             lithium = "2L6H23G-BR2UAGL-D4UAEGE-4C2RYN5-BIOVRPW-CSJNUY3-OPKCRS6-43CICAO";
-            beryllium = "KZ3VUZ7-YXF26WY-RGF5JK6-UYDSK56-RXERZRJ-7TARP2Z-ROKIHEP-2PGWSAQ";
           };
           description = ''
             Stable Syncthing device IDs by host name. Keep a host at null until
